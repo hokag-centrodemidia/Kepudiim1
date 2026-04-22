@@ -1,0 +1,185 @@
+@import url("https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Rubik+Wet+Paint&display=swap");
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: "Oswald", sans-serif;
+  background: linear-gradient(180deg, #f7d9a0, #e6a85c, #d88a3d);
+  min-height: 100vh;
+  padding: 10px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* CARD */
+.container {
+  width: 90%;
+  max-width: 450px;
+  min-height: 75vh;
+
+  background: linear-gradient(#9b3d00);
+
+  border-radius: 25px;
+  padding: 25px 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  animation: fadeIn 0.8s ease;
+  overflow: hidden;
+}
+
+/* LOGO */
+.logo {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.logo img {
+  width: 170px;
+  display: block;
+  margin: 0 auto;
+  animation: descer 0.8s ease;
+  margin-left: 110px;
+}
+
+/* BOTÕES */
+.endereço,
+.insta,
+.whats,
+.Produtos,
+.avaliar {
+  width: 100%;
+  padding: 16px;
+  padding-left: 20px;
+  margin-bottom: 12px;
+
+  border-radius: 14px;
+  background: linear-gradient(90deg, #ce7227, #a5521b);
+  color: #f1ea9b;
+  font-size: 16px;
+  font-weight: bold;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  text-decoration: none;
+  cursor: pointer;
+
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+  transition: 0.3s;
+
+  opacity: 0;
+  animation: subir 0.6s ease forwards;
+}
+
+/* HOVER */
+.endereço:hover,
+.insta:hover,
+.whats:hover,
+.Produtos:hover,
+.avaliar:hover {
+  transform: translateY(-3px) scale(1.03);
+  background: linear-gradient(90deg, #e68a3f, #c96a20);
+}
+
+/* ANIMAÇÃO EM SEQUÊNCIA */
+.endereço {
+  animation-delay: 0.2s;
+}
+.insta {
+  animation-delay: 0.4s;
+}
+.whats {
+  animation-delay: 0.6s;
+}
+.Produtos {
+  animation-delay: 0.8s;
+}
+.avaliar {
+  animation-delay: 1s;
+}
+
+/* ÍCONES */
+.endereço::before,
+.insta::before,
+.whats::before,
+.Produtos::before,
+.avaliar::before {
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+  font-size: 18px;
+}
+
+.endereço::before {
+  content: "\f3c5";
+}
+
+.insta::before {
+  font-family: "Font Awesome 6 Brands";
+  content: "\f16d";
+}
+
+.whats::before {
+  font-family: "Font Awesome 6 Brands";
+  content: "\f232";
+}
+
+.Produtos::before {
+  content: "\f2e7";
+}
+
+.avaliar::before {
+  content: "\f005";
+} /* ⭐ estrela */
+
+/* ANIMAÇÕES */
+@keyframes subir {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes descer {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* RESPONSIVO */
+@media (max-width: 480px) {
+  .container {
+    width: 95%;
+    min-height: 80vh;
+  }
+}
